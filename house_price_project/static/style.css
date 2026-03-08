@@ -1,0 +1,223 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: #1f4037;
+    color: white;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.nav-btn {
+    background: white;
+    color: #1f4037 !important;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: linear-gradient(to right, #1f4037, #99f2c8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: white;
+    color: #1f4037;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    transform: scale(1.1);
+}
+
+/* FEATURES */
+.features {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.feature-card {
+    background: #f4f4f4;
+    padding: 30px;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px;
+    background: #1f4037;
+    color: white;
+    text-align: center;
+}
+
+.stats h2 {
+    font-size: 35px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: white;
+}
+/* CENTERING */
+.center-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+/* FORM CARD */
+.form-card {
+    background: white;
+    padding: 40px;
+    width: 400px;
+    border-radius: 15px;
+    box-shadow: 0px 15px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* RESULT CARD */
+.result-card {
+    background: linear-gradient(to right, #1f4037, #99f2c8);
+    color: white;
+    padding: 50px;
+    border-radius: 20px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0px 15px 30px rgba(0,0,0,0.3);
+}
+
+.form-card input {
+    width: 100%;
+    padding: 10px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.form-card button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    background: #1f4037;
+    color: white;
+    border: none;
+    transition: 0.3s;
+}
+
+.form-card button:hover {
+    background: #14532d;
+}
+
+/* LOGIN BACKGROUND */
+.login-bg {
+background: url("https://images.unsplash.com/photo-1501183638710-841dd1904471");
+background-size: cover;
+background-position: center;
+height: 100vh;
+}
+
+/* PREDICT BACKGROUND */
+.predict-bg {
+background: url("https://images.unsplash.com/photo-1560518883-ce09059eeffa");
+background-size: cover;
+background-position: center;
+height: 100vh;
+}
+
+/* RESULT BACKGROUND */
+.result-bg {
+background: url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c");
+background-size: cover;
+background-position: center;
+height: 100vh;
+}
+
+/* ADMIN BACKGROUND */
+.admin-bg {
+background: url("https://images.unsplash.com/photo-1551836022-deb4988cc6c0");
+background-size: cover;
+background-position: center;
+height: 100vh;
+}
+
+.form-card {
+background: rgba(255,255,255,0.9);
+padding: 40px;
+border-radius: 15px;
+box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+width: 400px;
+text-align: center;
+}
+
+.center-container {
+display: flex;
+justify-content: center;
+align-items: center;
+height: 80vh;
+}
+
+.chart-container{
+    width:80%;
+    margin:50px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.chart-container h2{
+    text-align:center;
+    margin-bottom:20px;
+}

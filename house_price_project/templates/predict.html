@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Predict Price</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="predict-bg">
+
+<nav class="navbar">
+    <div class="logo">🏠 PricePredict</div>
+    <div>
+        <a href="/">Home</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<div class="center-container">
+    <div class="form-card">
+        <h2>Enter House Details</h2>
+        <form action="/result" method="POST">
+<label>Select Location</label>
+<select name="location" required>
+<option value="">Select Location</option>
+<option value="Hyderabad">Hyderabad</option>
+<option value="Bengaluru">Bengaluru</option>
+<option value="Chennai">Chennai</option>
+<option value="Mumbai">Mumbai</option>
+<option value="Delhi">Delhi</option>
+<option value="Pune">Pune</option>
+<option value="Kolkata">Kolkata</option>
+<option value="Ahmedabad">Ahmedabad</option>
+<option value="Jaipur">Jaipur</option>
+<option value="Visakhapatnam">Visakhapatnam</option>
+</select>
+
+<input type="number" name="bhk" placeholder="BHK" required>
+<input type="number" name="furnishing" placeholder="Furnishing (1/0)" required>
+<input type="number" name="sqft" placeholder="Square Feet" required>
+<input type="number" name="oldyears" placeholder="House Age" required>
+<input type="number" name="floor" placeholder="Floor Number" required>
+
+<button type="submit">Predict Price</button>
+
+</form>
+    </div>
+</div>
+
+</body>
+</html>

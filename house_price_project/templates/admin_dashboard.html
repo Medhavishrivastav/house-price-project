@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="admin-bg">
+
+<nav class="navbar">
+<div class="logo">Admin Dashboard</div>
+<a href="/logout">Logout</a>
+</nav>
+
+<div class="center-container">
+
+<div class="form-card">
+
+<h2>Registered Users</h2>
+
+<h2>System Statistics</h2>
+
+<p>Total Users: {{ total_users }}</p>
+
+<p>Total Predictions: {{ total_predictions }}</p>
+
+<table border="1" width="100%">
+
+<tr>
+<th>ID</th>
+<th>Username</th>
+<th>Action</th>
+</tr>
+
+{% for user in users %}
+
+<tr>
+<td>{{ user[0] }}</td>
+<td>{{ user[1] }}</td>
+<td>
+<a href="/delete_user/{{ user[0] }}">Delete</a>
+</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>

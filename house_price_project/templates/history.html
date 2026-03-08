@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Prediction History</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="logo">Prediction History</div>
+<a href="/predict">Back</a>
+</nav>
+
+<div class="center-container">
+
+<div class="form-card">
+
+<h2>Past Predictions</h2>
+
+<table border="1" width="100%">
+
+<tr>
+<th>BHK</th>
+<th>Sqft</th>
+<th>Age</th>
+<th>Floor</th>
+<th>Price</th>
+</tr>
+
+{% for row in data %}
+
+<tr>
+<td>{{row[1]}}</td>
+<td>{{row[3]}}</td>
+<td>{{row[4]}}</td>
+<td>{{row[5]}}</td>
+<td>{{row[6]}}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>

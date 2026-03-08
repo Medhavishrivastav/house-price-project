@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="result-bg">
+
+<nav class="navbar">
+    <div class="logo">🏠 PricePredict</div>
+    <div>
+        <a href="/predict">Predict Again</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<div class="center-container">
+    <div class="result-card">
+        <h2>Predicted Price</h2>
+        <h3>Location: {{ location }}</h3>
+        <h1>₹ {{ prediction }}</h1>
+        <p>Model Accuracy: {{ accuracy }}%</p>
+    </div>
+</div>
+<div class="chart-container">
+
+<h2>City Price Comparison</h2>
+
+<canvas id="priceChart"></canvas>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+
+const ctx = document.getElementById('priceChart');
+
+new Chart(ctx, {
+    type: 'bar',
+    data: {
+        labels: [
+            'Hyderabad',
+            'Bengaluru',
+            'Chennai',
+            'Mumbai',
+            'Delhi',
+            'Pune',
+            'Kolkata',
+            'Ahmedabad',
+            'Jaipur',
+            'Visakhapatnam'
+        ],
+        datasets: [{
+            label: 'Average House Price',
+            data: [
+                4500000,
+                5200000,
+                4000000,
+                6500000,
+                6000000,
+                4800000,
+                4200000,
+                3900000,
+                3500000,
+                3700000
+            ],
+            backgroundColor: [
+                '#4CAF50',
+                '#2196F3',
+                '#FF9800',
+                '#E91E63',
+                '#9C27B0',
+                '#00BCD4',
+                '#FFC107',
+                '#795548',
+                '#607D8B',
+                '#8BC34A'
+            ]
+        }]
+    },
+    options: {
+        responsive: true,
+        plugins: {
+            legend: {
+                display: true
+            }
+        }
+    }
+});
+
+</script>
+</body>
+</html>
